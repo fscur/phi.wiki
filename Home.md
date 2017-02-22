@@ -10,7 +10,7 @@
 
 ## Experimental frameworks
 
--	[Vulkan](https://github.com/fscur/vulkantests)
+-	[Vulkan](https://github.com/fscur/vulkan_tests)
 
 -	[OpenGL](https://github.com/fscur/testmesh)
 
