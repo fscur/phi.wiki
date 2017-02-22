@@ -12,7 +12,7 @@
 
 -	[Vulkan](https://fscur@bitbucket.org/phiengine/vulkan_tests.git)
 
--	[OpenGL](https://fscur@bitbucket.org/phiengine/testmesh.git)
+-	[OpenGL](https://github.com/fscur/testmesh)
 
 ## Compilers
 
